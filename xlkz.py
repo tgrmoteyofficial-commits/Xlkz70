@@ -152,9 +152,9 @@ def India():
     clear()
     with ThreadPool(max_workers=30) as sexy:
         clear()
-        print(f'{G1}[{A}≈{G1}]{G1} SIM CODE  {E}➢{E} {code}')
-        print(f'{G1}[{A}≈{G1}]{G1} TOTAL UID {E}➢{E} {str(len(user))}')
-        print(f"{G1}[{A}={G1}]{G1} TURN {G1}[{A}ON{G1}/{A}OFF{G1}] AIRPLANE MODE EVERY {A}3{G1} MIN");linex()
+        print(f'{G1}[{E}≈{G1}]{G1} SIM CODE  {E}➢{E} {code}')
+        print(f'{G1}[{E}≈{G1}]{G1} TOTAL UID {E}➢{E} {str(len(user))}')
+        print(f"{G1}[{E}={G1}]{G1} TURN {G1}[{A}ON{G1}/{A}OFF{G1}] AIRPLANE MODE EVERY {A}3{G1} MIN");linex()
         for love in user:
             ids = code + love
             psd = [love,ids[:8],'57273200','59039200','57575751']
