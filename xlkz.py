@@ -118,8 +118,8 @@ def bd():
     clear()
     with ThreadPool(max_workers=30) as sexy:
         clear()
-        print(f'{G1}[{A}≈{G1}]{G1} SIM CODE  {A}➢{A} {code}')
-        print(f'{G1}[{A}≈{G1}]{G1} TOTAL UID {A}➢{A} {str(len(user))}')
+        print(f'{G1}[{A}≈{G1}]{G1} SIM CODE  {E}➢{E} {code}')
+        print(f'{G1}[{A}≈{G1}]{G1} TOTAL UID {E}➢{AlE} {str(len(user))}')
         print(f"{G1}[{A}={G1}]{G1} TURN {G1}[{A}ON{G1}/{A}OFF{G1}] AIRPLANE MODE EVERY {A}3{G1} MIN");linex()
         for love in user:
             ids = code + love
@@ -141,19 +141,19 @@ def bd():
 #__________________INDIA DEF____________#
 def India():
     clear()
-    print(f'{G1}[{A}≈{G1}]{G1} EXAMPLE {A}➢{A} +91639{G}/{A}+91934{G}/{A}+91902{G}/{A}+91701');linex()
+    print(f'{G1}[{A}≈{G1}]{G1} EXAMPLE {E}➢{E} +91639{G}/{A}+91934{G}/{A}+91902{G}/{A}+91701');linex()
     code = input(f'{G1}[{A}?{G1}]{G1} CHOICE  {A}➢{G1} ')
     clear()
-    print(f'{G1}[{A}≈{G1}]{G1} EXAMPLE {A}➢{A} 3000{G}/{A}5000{G}/{A}10000{G}/{A}99999');linex()
-    limit = int(input(f'{G1}[{A}?{G1}]{G1} CHOICE  {A}➢{G1} '))
+    print(f'{G1}[{A}≈{G1}]{G1} EXAMPLE {E}➢{E} 3000{G}/{A}5000{G}/{A}10000{G}/{A}99999');linex()
+    limit = int(input(f'{G1}[{A}?{G1}]{G1} CHOICE  {E}➢{G1} '))
     for x in range(limit):
         nmp = "". join(random.choice(string.digits) for _ in range(7))
         user.append(nmp)
     clear()
     with ThreadPool(max_workers=30) as sexy:
         clear()
-        print(f'{G1}[{A}≈{G1}]{G1} SIM CODE  {A}➢{A} {code}')
-        print(f'{G1}[{A}≈{G1}]{G1} TOTAL UID {A}➢{A} {str(len(user))}')
+        print(f'{G1}[{A}≈{G1}]{G1} SIM CODE  {E}➢{E} {code}')
+        print(f'{G1}[{A}≈{G1}]{G1} TOTAL UID {E}➢{E} {str(len(user))}')
         print(f"{G1}[{A}={G1}]{G1} TURN {G1}[{A}ON{G1}/{A}OFF{G1}] AIRPLANE MODE EVERY {A}3{G1} MIN");linex()
         for love in user:
             ids = code + love
